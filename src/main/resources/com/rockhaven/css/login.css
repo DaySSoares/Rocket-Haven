@@ -1,0 +1,57 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+    -fx-background-color: #1E1E1E;
+    -fx-background-radius: 8px;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+#txt_user, #txt_senha {
+    -fx-background-color: #00000038;
+    -fx-padding: 13px;
+    -fx-background-radius: 8px;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-text-fill: white;
+}
+
+#txt_user:focused, #txt_senha:focused {
+    -fx-background-color: #3A3A3A38;
+}
+
+.label {
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-text-fill: #D4C6A1;
+    -fx-font-family: "Segoe UI", "Arial Rounded MT Bold", sans-serif;
+    -fx-text-align: center;
+}
+
+.btn_entrar {
+    -fx-background-color: #7f9898;
+    -fx-background-radius: 8px;
+    -fx-background-radius: 45px;
+}
+
+.btn_entrar:hover {
+    -fx-background-color: #404c4c;
+}
+
+#btn_sair{
+    -fx-background-color: transparent;
+    -fx-text-fill: #B3B3B3;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+#btn_sair:hover {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-text-align: center;
+}
+

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" 
+            maxWidth="278.0" 
+            prefHeight="126.0" 
+            prefWidth="278.0" 
+            style="-fx-background-color: #2c2c2c;" 
+            styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" 
+            xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="com.rockhaven.controller.CardController"
+            fx:id="cardContainer" 
+            onMouseClicked="#onCardClicked">
+    <stylesheets>
+        <URL value="@/com/rockhaven/css/card.css" />
+    </stylesheets>
+   <children>
+      <ImageView fx:id="img_disco" fitHeight="91.0" fitWidth="84.0" layoutX="8.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true" styleClass="img-disco">
+         <image>
+            <Image url="@../img/disco.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="lbl_evento" layoutX="108.0" layoutY="33.0" maxWidth="120" style="-fx-font-size: 15px;" text="Evento" wrapText="true" />
+      <Label fx:id="lbl_data" layoutX="108.0" layoutY="76.0" maxWidth="120" text="Data" wrapText="true" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" fx:id="cardContainer" prefHeight="150.0" prefWidth="300.0" 
+            style="-fx-background-color: #535353; -fx-border-radius: 10; -fx-min-width: 292; -fx-max-width: 278;" 
+            styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" 
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.rockhaven.controller.CardGraficoController">
+    <stylesheets>
+        <URL value="@/com/rockhaven/css/cardgrafico.css" />
+    </stylesheets>
+   <children>
+      <Label fx:id="lbl_ingressosVendidos" layoutX="17.0" layoutY="75.0" style="-fx-font-size: 14;" text="Ingressos Vendidos: 0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbl_pessoasEsperadas" layoutX="17.0" layoutY="103.0" style="-fx-font-size: 14;" text="Pessoas Esperadas: 0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="10.0" layoutY="19.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/disco.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="lbl_atracao" layoutX="62.0" layoutY="12.0" style="-fx-font-weight: bold;" text="Atração" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbl_data" layoutX="62.0" layoutY="40.0" text="Data" textFill="#b2b2b2">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

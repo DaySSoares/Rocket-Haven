@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane id="AnchorPane" prefHeight="734.0" prefWidth="1412.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.rockhaven.controller.Gerenciar_eventosController">
+    <stylesheets>
+        <URL value="@/com/rockhaven/css/gerenciar_eventos.css" />
+    </stylesheets>
+   <children>
+       
+      <Pane fx:id="pane_barra_tarefas" layoutX="20.0" layoutY="18.0" prefHeight="698.0" prefWidth="68.0" style="-fx-background-color: #212121;">
+         <children>
+            <ImageView fx:id="img_sair" fitHeight="33.0" fitWidth="38.0" layoutX="18.0" layoutY="644.0" onMouseClicked="#sair" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/sair.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="img_voltar" fitHeight="33.0" fitWidth="38.0" layoutX="14.0" layoutY="20.0" onMouseClicked="#voltar_home" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/arrow.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="img_add" fitHeight="39.0" fitWidth="41.0" layoutX="15.0" layoutY="76.0" onMouseClicked="#add_evento" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/add_icon.png" />
+               </image>
+            </ImageView>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </Pane>
+      
+      <ScrollPane fx:id="pane_eventos" fitToHeight="true" fitToWidth="true" layoutX="1061.0" layoutY="78.0" prefHeight="638.0" prefWidth="328.0">
+         <content>
+            <VBox fx:id="container_eventos" prefHeight="624.0" prefWidth="326.0" styleClass="container-eventos" />
+         </content>
+      </ScrollPane>
+      <Pane fx:id="pane_center" layoutX="109.0" layoutY="77.0" prefHeight="420.0" prefWidth="935.0" style="-fx-background-color: #212121;">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+         <children>
+            <Pane fx:id="pane_eventos_infos" layoutX="14.0" layoutY="14.0" prefHeight="393.0" prefWidth="906.0">
+               <children>
+                  <TextField fx:id="txt_data" layoutX="331.0" layoutY="70.0" promptText="Data" style="-fx-padding: 20; -fx-font-size: 18;" styleClass="txt_dados" />
+                  <TextField fx:id="txt_atracao" layoutX="45.0" layoutY="70.0" promptText="Atração" style="-fx-padding: 20; -fx-font-size: 18;" styleClass="txt_dados" />
+                  <TextField fx:id="txt_qtdPessoas" layoutX="300.0" layoutY="191.0" prefHeight="70.0" prefWidth="300.0" promptText="Qtd. de Pessoas Esperadas" style="-fx-padding: 20; -fx-font-size: 18; -fx-alignment: center;" styleClass="txt_dados" />
+                  <TextField fx:id="txt_valorIngresso" layoutX="42.0" layoutY="194.0" promptText="Valor Ingresso" style="-fx-padding: 20; -fx-font-size: 18; -fx-alignment: center;" styleClass="txt_dados" />
+                  <Label layoutX="331.0" layoutY="39.0" style="-fx-font-size: 20;" text="Data" />
+                  <Label layoutX="45.0" layoutY="40.0" style="-fx-font-size: 20;" text="Atração" />
+                  <Label layoutX="300.0" layoutY="161.0" style="-fx-font-size: 20;" text="Quantidade de Pessoas Esperadas" />
+                  <Label layoutX="42.0" layoutY="161.0" style="-fx-font-size: 20;" text="Valor do Ingresso" />
+                  <Button fx:id="btn_saveEvento" layoutX="163.0" layoutY="303.0" mnemonicParsing="false" onMouseClicked="#salvarEvento" prefHeight="53.0" prefWidth="488.0" style="-fx-padding: 18;" text="Salvar Evento" />
+                  <TextField fx:id="txt_hora" layoutX="619.0" layoutY="70.0" promptText="Horário" style="-fx-padding: 20; -fx-font-size: 18;" styleClass="txt_dados" />
+                  <Label layoutX="619.0" layoutY="39.0" style="-fx-font-size: 20;" text="Horário" />
+                  <Button fx:id="btn_remove" layoutX="662.0" layoutY="306.0" mnemonicParsing="false" onMouseClicked="#removerEvento" style="-fx-padding: 15;" text="Remover" />
+                  <TextField fx:id="txt_tempoShow" layoutX="622.0" layoutY="192.0" promptText="Tempo" style="-fx-padding: 20; -fx-font-size: 18; -fx-alignment: center;" styleClass="txt_dados" />
+                  <Label layoutX="622.0" layoutY="161.0" style="-fx-font-size: 20;" text="Tempo de Show" />
+               </children>
+            </Pane>
+         </children>
+      </Pane>
+      <Pane fx:id="pane_graficos" layoutX="109.0" layoutY="516.0" prefHeight="200.0" prefWidth="935.0" style="-fx-background-color: #212121;">
+         <children>
+            <HBox fx:id="hbox_graficos" layoutX="14.0" layoutY="10.0" prefHeight="178.0" prefWidth="906.0" />
+         </children></Pane>
+      <TextField fx:id="txt_search" layoutX="543.0" layoutY="14.0" prefHeight="47.0" prefWidth="465.0" promptText="Pesquisar Evento" style="-fx-padding: 15; -fx-font-size: 15;" />
+   </children>
+</AnchorPane>

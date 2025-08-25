@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="733.0" prefWidth="1263.0" style="-fx-background-color: #1E1E1E;" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.rockhaven.controller.Cadastro_clientesController">
+    <stylesheets>
+        <URL value="@/com/rockhaven/css/cadastro_clientes.css" />
+    </stylesheets>
+    
+   <children>
+      <Pane fx:id="pane_cadastro" layoutX="96.0" layoutY="19.0" prefHeight="700.0" prefWidth="865.0" style="-fx-background-color: #212121;">
+         <children>
+            <Label layoutX="76.0" layoutY="274.0" text="Nome">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txt_nome" layoutX="76.0" layoutY="299.0" prefHeight="43.0" prefWidth="714.0" style="-fx-padding: 13px;" styleClass="txt_dados" />
+            <Label layoutX="76.0" layoutY="357.0" text="CPF">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txt_cpf" layoutX="76.0" layoutY="382.0" prefHeight="43.0" prefWidth="346.0" style="-fx-padding: 13px;" styleClass="txt_dados" />
+            <Label layoutX="443.0" layoutY="357.0" text="Data de Nascimento">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txt_data_nasc" layoutX="437.0" layoutY="382.0" prefHeight="43.0" prefWidth="353.0" style="-fx-padding: 13px;" styleClass="txt_dados" />
+            <Label layoutX="437.0" layoutY="442.0" text="Telefone">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txt_tel" layoutX="438.0" layoutY="471.0" prefHeight="43.0" prefWidth="353.0" style="-fx-padding: 13px;" styleClass="txt_dados" />
+            <Button fx:id="btn_save_cli" layoutX="185.0" layoutY="582.0" mnemonicParsing="false" onMouseClicked="#salvarCli" prefHeight="47.0" prefWidth="346.0" style="-fx-padding: 13;" text="Salvar Cliente" />
+            <Button fx:id="btn_remove_cli" layoutX="542.0" layoutY="586.0" mnemonicParsing="false" onMouseClicked="#removerCli" style="-fx-padding: 15;" text="Remover Cliente" />
+            <TextField fx:id="txt_email" layoutX="70.0" layoutY="471.0" prefHeight="43.0" prefWidth="346.0" style="-fx-padding: 13px;" styleClass="txt_dados" />
+            <Label fx:id="lbl_titulo" layoutX="328.0" layoutY="78.0" prefHeight="58.0" prefWidth="391.0" text="Cadastro de Clientes">
+               <font>
+                  <Font size="40.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="img_logo" fitHeight="165.0" fitWidth="169.0" layoutX="33.0" layoutY="24.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/logo-RockHaven2.png" />
+               </image>
+            </ImageView>
+            <TextField fx:id="txt_search_CPF" layoutX="38.0" layoutY="189.0" prefHeight="37.0" prefWidth="391.0" promptText="Pesquisar CPF" style="-fx-padding: 10;" />
+            <Label layoutX="70.0" layoutY="442.0" text="Email">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </Pane>
+      
+      <Pane fx:id="pane_barra_tarefas" layoutX="14.0" layoutY="16.0" prefHeight="703.0" prefWidth="68.0" style="-fx-background-color: #212121;">
+         <children>
+            <ImageView fx:id="img_voltar" fitHeight="33.0" fitWidth="38.0" layoutX="14.0" layoutY="14.0" onMouseClicked="#voltar_home" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/arrow.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="img_sair" fitHeight="33.0" fitWidth="38.0" layoutX="18.0" layoutY="656.0" onMouseClicked="#sair" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/sair.png" />
+               </image>
+            </ImageView>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </Pane>
+      <ScrollPane fx:id="pane_clientes" fitToHeight="true" fitToWidth="true" layoutX="974.0" layoutY="17.0" prefHeight="700.0" prefWidth="275.0" style="-fx-background-color: #212121;">
+         <content>
+            <VBox fx:id="container_clientes" fillWidth="true" layoutX="978.0" layoutY="14.0" spacing="10.0" style="-fx-background-color: #212121;" styleClass="container-eventos" />
+         </content>
+      </ScrollPane>
+   </children>
+</AnchorPane>

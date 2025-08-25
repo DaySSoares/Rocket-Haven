@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="78.0" prefWidth="228.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1" fx:controller="com.rockhaven.controller.CardClienteController">
+    <stylesheets>
+        <URL value="@/com/rockhaven/css/cardcliente.css" />
+    </stylesheets>
+   <children>
+      <Label fx:id="lbl_nome" layoutX="25.0" layoutY="18.0" text="Nome" />
+      <Label fx:id="lbl_cpf" layoutX="25.0" layoutY="43.0" text="CPF" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="467.0" prefWidth="678.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1" fx:controller="com.rockhaven.controller.NewUserController">
+    <stylesheets>
+        <URL value="@/com/rockhaven/css/newuser.css" />
+    </stylesheets>
+   <children>
+      <ImageView fx:id="img_logo" fitHeight="186.0" fitWidth="186.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/logo-RockHaven.png" />
+         </image>
+      </ImageView>
+      <TextField id="txt_user" fx:id="txt_cpf" layoutX="219.0" layoutY="205.0" prefHeight="46.0" prefWidth="240.0" promptText="CPF">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <TextField id="txt_senha" fx:id="txt_senha" layoutX="219.0" layoutY="285.0" prefHeight="46.0" prefWidth="240.0" promptText="Senha">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <Label layoutX="219.0" layoutY="182.0" text="CPF" textFill="#d4c6a1">
+         <font>
+            <Font name="Segoe UI" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="219.0" layoutY="262.0" text="Senha" textFill="#d4c6a1">
+         <font>
+            <Font name="Segoe UI" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="btn_salvar" layoutX="181.0" layoutY="360.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="194.0" text="Salvar" />
+      <Button fx:id="btn_cancel" layoutX="386.0" layoutY="365.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="112.0" text="Cancelar" />
+   </children>
+</AnchorPane>

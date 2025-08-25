@@ -1,0 +1,146 @@
+
+.mainFxmlClass {
+    -fx-background-color: #141414;
+    -fx-background-radius: 8px;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+/*Barra de Tarefas & Pane`s*/
+
+#pane_barra_tarefas, #pane_botoes, #pane_center, #pane_graficos {
+    -fx-background-color: #212121;
+    -fx-background-radius: 8px;
+}
+
+#img_voltar, #img_add{
+    -fx-opacity: 0.7;
+}
+
+#img_voltar:hover, #img_add:hover{
+    -fx-opacity: 0.4;
+}
+
+.scroll-pane {
+    -fx-background-color: #212121;
+    -fx-background-radius: 8px;
+}
+
+.vbox {
+    -fx-alignment: center;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Barra de rolagem */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 15px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #3A0A0A; /* Cor da barra arrastável */
+    -fx-background-radius: 10px;
+}
+
+/* ------------------------TextFields--------------------------- */
+
+.txt_dados{
+    -fx-background-color: #00000038;
+    -fx-padding: 20px;
+    -fx-background-radius: 8px;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+}
+
+.txt_dados:focused {
+    -fx-background-color: #3A3A3A38;
+}
+
+#txt_search{
+    -fx-background-color: #535353;
+    -fx-padding: 10px;
+    -fx-background-radius: 8px;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-text-fill: white;
+}
+
+/*------------------------------------------------------------*/
+
+#container_eventos {
+    -fx-spacing: 15px;
+    -fx-padding: 20px 0 20px 18px; /* top, right, bottom, left*/
+    -fx-pref-width: 278px; /* largura dos cards */
+}
+
+.card-gerenciar{
+    -fx-padding: 0px 0 20px 18px; /* top, right, bottom, left */
+}
+
+#hbox_graficos {
+    -fx-padding: 0px 0 0px 0px;
+    -fx-spacing: 15px;
+}
+
+.card-grafico{
+    -fx-padding: 0px 0 20px 18px; /* top, right, bottom, left */
+}
+
+/*------------------------Labels------------------------------*/
+
+.data-label{
+    -fx-text-fill: #F8F8F8;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+#lbl_titulo{
+    -fx-font-weight: bold;
+    -fx-font-size: 60px;
+    -fx-text-fill: #F8f8f8;
+    -fx-font-family: "Segoe UI", "Arial Rounded MT Bold", sans-serif;
+    -fx-text-align: center;
+}
+
+.label {
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-text-fill: #B3B3B3;
+    -fx-font-family: "Segoe UI", "Arial Rounded MT Bold", sans-serif;
+    -fx-text-align: center;
+}
+
+/*------------------------Buttons------------------------------*/
+
+.button{
+    -fx-background-color: #7f9898;
+    -fx-text-fill: whitesmoke;
+    -fx-background-radius: 40px;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.button:hover{
+    -fx-background-color: #404c4c;
+}
+
+#btn_remove{
+    -fx-background-color: transparent;
+    -fx-text-fill: #B3B3B3;
+    -fx-font-weight: bold;
+    -fx-font-size: 18px;
+}
+
+#btn_remove:hover{
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 21px;
+    -fx-text-align: center;
+}

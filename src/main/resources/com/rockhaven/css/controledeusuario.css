@@ -1,0 +1,163 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+    -fx-background-color: #1E1E1E;
+    -fx-background-radius: 8px;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+/* ------------------------TextFields--------------------------- */
+
+.txt_dados{
+    -fx-background-color: #00000038;
+    -fx-padding: 13px;
+    -fx-background-radius: 8px;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-text-fill: white;
+}
+
+.txt_dados:focused {
+    -fx-background-color: #3A3A3A38;
+}
+
+#txt_search_cod{
+    -fx-background-color: #535353;
+    -fx-padding: 10px;
+    -fx-background-radius: 8px;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-text-fill: white;
+}
+
+/* ---------------------ComboBox------------------------------- */
+
+#cmb_cargo, #cmb_status{
+    -fx-background-color: #00000038;
+    -fx-padding: 10px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: whitesmoke;
+    -fx-font-size: 14px;
+}
+
+/* Estilo da lista que aparece ao clicar na ComboBox */
+.combo-box-popup > .list-view {
+    -fx-background-color: #535353;
+    -fx-border-color: transparent;
+    -fx-background-radius: 8px;
+    -fx-cell-size: 40px;
+}
+
+/* Estilo dos itens individuais dentro da lista suspensa */
+.combo-box-popup > .list-view .list-cell {
+    -fx-background-color: #535353;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.combo-box-popup > .list-view .list-cell:hover {
+    -fx-background-color: #3a3a3a;
+}
+
+/* ------------------------Buttons------------------------------- */
+
+.button{
+    -fx-background-color: #7f9898;
+    -fx-text-fill: whitesmoke;
+    -fx-background-radius: 40px;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.button:hover{
+    -fx-background-color: #404c4c;
+}
+
+#img_voltar:hover{
+    -fx-opacity: 0.7;
+}
+
+#btn_remove_user{
+    -fx-background-color: transparent;
+    -fx-text-fill: #B3B3B3;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+#btn_remove_user:hover{
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-text-align: center;
+}
+
+/* -------------------------Labels---------------------------- */
+
+#lbl_titulo{
+    -fx-font-weight: bold;
+    -fx-font-size: 40px;
+    -fx-text-fill: #D4C6A1;
+    -fx-font-family: "Segoe UI", "Arial Rounded MT Bold", sans-serif;
+    -fx-text-align: center;
+}
+
+.label {
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-text-fill: #B3B3B3;
+    -fx-font-family: "Segoe UI", "Arial Rounded MT Bold", sans-serif;
+    -fx-text-align: center;
+}
+
+/* -------------------------Panes---------------------------- */
+
+#pane_dados {
+    -fx-background-color: #212121;
+    -fx-background-radius: 8px;
+}
+
+#pane_barra_tarefas {
+    -fx-background-color: #212121;
+    -fx-background-radius: 8px;
+}
+
+.scroll-pane {
+    -fx-background-color: #212121;
+    -fx-background-radius: 8px;
+}
+
+.vbox {
+    -fx-alignment: center;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Barra de rolagem */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 15px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #3A0A0A; /* Cor da barra arrastável */
+    -fx-background-radius: 10px;
+}
+
+/*------------------------------------------------------------*/
+
+#container_funcionarios {
+    -fx-spacing: 15px;
+    -fx-padding: 14px 0 14px 14px; /* top, right, bottom, left*/
+    -fx-pref-width: 180px; /* largura dos cards */
+}
+
+.card-gerenciar{
+    -fx-padding: 0px 0 20px 18px; /* top, right, bottom, left */
+}

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="734.0" prefWidth="1412.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.rockhaven.controller.Home_donoController">
+    <stylesheets>
+        <URL value="@/com/rockhaven/css/home_dono.css" />
+    </stylesheets>
+    
+   <children>
+      
+      <Label fx:id="lbl_titulo" layoutX="648.0" layoutY="37.0" text="Bem-vindo! DONO">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      
+      <ImageView fx:id="img_logo" fitHeight="274.0" fitWidth="299.0" layoutX="158.0" layoutY="37.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/logo-RockHaven2.png" />
+         </image>
+      </ImageView>
+         
+      <Label fx:id="lbl_titulo1" layoutX="772.0" layoutY="164.0" text="Eventos ocorrendo hoje">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <ScrollPane fx:id="pane_eventos" fitToHeight="true" fitToWidth="true" layoutX="476.0" layoutY="216.0" prefHeight="496.0" prefWidth="914.0">
+         <content>
+            <GridPane fx:id="container_card" alignment="TOP_LEFT" hgap="20" prefHeight="466.0" prefWidth="872.0" style="-fx-background-color: #3A3A3A38;" vgap="20">
+              <columnConstraints>
+                <ColumnConstraints maxWidth="278.0" minWidth="278.0" prefWidth="278.0" />
+                <ColumnConstraints maxWidth="278.0" minWidth="278.0" prefWidth="278.0" />
+                <ColumnConstraints maxWidth="278.0" minWidth="278.0" prefWidth="278.0" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints maxHeight="126.0" minHeight="126.0" prefHeight="126.0" />
+                <RowConstraints maxHeight="126.0" minHeight="126.0" prefHeight="126.0" />
+                <RowConstraints maxHeight="126.0" minHeight="126.0" prefHeight="126.0" />
+              </rowConstraints>
+               <padding>
+                  <Insets left="15.0" top="15.0" />
+               </padding>
+            </GridPane>
+         </content>
+      </ScrollPane>
+      <Pane fx:id="pane_barra_tarefas" layoutX="20.0" layoutY="18.0" prefHeight="698.0" prefWidth="68.0" style="-fx-background-color: #212121;">
+         <children>
+            <ImageView fx:id="img_sair" fitHeight="33.0" fitWidth="38.0" layoutX="18.0" layoutY="644.0" onMouseClicked="#sair" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/sair.png" />
+               </image>
+            </ImageView>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </Pane>
+      <Pane fx:id="pane_botoes" layoutX="105.0" layoutY="289.0" prefHeight="422.0" prefWidth="352.0">
+         <children>
+            
+                              <VBox id="boxBotoes" fx:id="boxBotoes" layoutX="9.0" layoutY="96.0" prefHeight="322.0" prefWidth="334.0" style="-fx-background-color: #212121;">
+               <children>
+                  <Button fx:id="btn_gerenciar_eventos" mnemonicParsing="false" onMouseClicked="#mudar_tela" prefHeight="47.0" prefWidth="389.0" style="-fx-padding: 10;" text="Gerenciamento de Eventos" userData="Gerenciar_eventos" />
+                  <Button fx:id="btn_editar_funcionarios" mnemonicParsing="false" onMouseClicked="#mudar_tela" prefHeight="47.0" prefWidth="374.0" style="-fx-padding: 10;" text="Editar Funcionários" userData="ControleDeUsuario">
+                     <opaqueInsets>
+                        <Insets top="20.0" />
+                     </opaqueInsets>
+                  </Button>
+                  <Button fx:id="btn_gen_cli" mnemonicParsing="false" onMouseClicked="#mudar_tela" prefHeight="47.0" prefWidth="445.0" style="-fx-padding: 10;" text="Gerenciar Clientes" userData="Cadastro_clientes" />
+               </children>
+               <opaqueInsets>
+                  <Insets top="50.0" />
+               </opaqueInsets>
+            </VBox>
+         </children>
+      </Pane>
+      
+   </children>
+    
+</AnchorPane>

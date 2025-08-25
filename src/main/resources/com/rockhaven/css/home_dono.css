@@ -1,0 +1,105 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+    -fx-background-color: #141414;
+    -fx-background-radius: 8px;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+#boxBotoes, #boxBotoesEquipe {
+    -fx-spacing: 20px;
+}
+
+.button{
+    -fx-background-color: #3A0A0A;
+    -fx-text-fill: whitesmoke;
+    -fx-background-radius: 60px;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding:10px;
+}
+
+.button:hover{
+    -fx-background-color: #340909;
+}
+
+#img_voltar{
+    -fx-opacity: 0.7;
+}
+
+#img_voltar:hover{
+    -fx-opacity: 0.4;
+}
+
+#lbl_titulo{
+    -fx-font-weight: bold;
+    -fx-font-size: 40px;
+    -fx-text-fill: #D4C6A1;
+    -fx-font-family: "Segoe UI", "Arial Rounded MT Bold", sans-serif;
+    -fx-text-align: center;
+}
+
+#lbl_titulo1{
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-text-fill: #D4C6A1;
+    -fx-font-family: "Segoe UI", "Arial Rounded MT Bold", sans-serif;
+    -fx-text-align: center;
+}
+
+.label {
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-text-fill: #B3B3B3;
+    -fx-font-family: "Segoe UI", "Arial Rounded MT Bold", sans-serif;
+    -fx-text-align: center;
+}
+
+#pane_eventos {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8px;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+#container_card {
+    -fx-hgap: 20px;
+    -fx-vgap: 20px;
+    -fx-background-radius: 8px;
+    -fx-background-color: #3A3A3A38;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.viewport {
+    -fx-background-color: transparent;
+}
+
+/* Barra vertical */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 15px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #3A0A0A; /* Cor da barra arrastável */
+    -fx-background-radius: 10px;
+}
+
+#pane_barra_tarefas, #pane_botoes {
+    -fx-background-color: #212121;
+    -fx-background-radius: 8px;
+}
